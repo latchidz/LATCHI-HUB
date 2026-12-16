@@ -1,0 +1,98 @@
+[
+  {
+    "asset": "box64/box64-0.4.4.tzst",
+    "changes": [
+      {
+        "path": "./usr/local/bin/box64",
+        "before": "9c1517392d5d1824cd64e8d26f7aed9fb28402b4fa23cbb24f564cf6e2608ca9",
+        "after": "0d7fee6f58c27ceecc9dc341a54b43fe580a5c629ac4ce38a5ae35abe69df481",
+        "bytes": 30725672
+      }
+    ],
+    "source_sha256": "e1a34fed50bb38ef7fbf51ad5e5b9a76ec4c8178f9cfb4b9f6def0497f2f446c",
+    "derived_sha256": "3a025827a70ece1ee5e299f0f8866459915b8eb211da6c976dc2106d587f4301"
+  },
+  {
+    "asset": "container_pattern.tzst",
+    "changes": [
+      {
+        "path": ".wine/dosdevices/z:",
+        "link_before": "/data/data/com.winlator/files/rootfs",
+        "link_after": "/data/data/dz.latchi.gh/files/rootfs"
+      }
+    ],
+    "source_sha256": "8ae3a4fee33e86da26826395650bb07c6f49ce94629ea4b9442bc633b6b8ca33",
+    "derived_sha256": "9e5e653351a33aba94fbafb6b2a92da1c81d84876123bdf428570ec889be9631"
+  },
+  {
+    "asset": "graphics_driver/gladio-1.1.tzst",
+    "changes": [
+      {
+        "path": "./usr/lib/libGL.so.1.7.0",
+        "before": "3260850171532d4aa4b2b0616d4693d15d6644b35e2277e09c0da8b0ae6e66ff",
+        "after": "324b3752cee66d0742e887ef6ba45fd37e0a436f83965da1d00c6a148c07f5dd",
+        "bytes": 530432
+      }
+    ],
+    "source_sha256": "925a492ca58d4670271aabe6c6aaeef0df1e22932955025afb3fe23f26442ac3",
+    "derived_sha256": "02a4158bc302b782b002af4a177f9284ff4ad077804bcf90391b8646f2bfefd7"
+  },
+  {
+    "asset": "graphics_driver/turnip-26.2.0.tzst",
+    "changes": [
+      {
+        "path": "./usr/share/vulkan/icd.d/freedreno_icd.aarch64.json",
+        "before": "932555d7d725eef1e6eb7306aae9c8546362fc0c976213bf893ce6b5c33d4bef",
+        "after": "7f0c1d889858d161707cb6551791a81d25515197b5d5b8c1c268ed0007828c33",
+        "bytes": 212
+      }
+    ],
+    "source_sha256": "1e5bd643d64b450960ea3208cc96599a4de577f178e9ba0843b1c37083ce50d2",
+    "derived_sha256": "26973f744b86b4cae0b835c134824fbdbc8c56223439efb012d38de3625615f5"
+  },
+  {
+    "asset": "graphics_driver/virgl-23.1.9.tzst",
+    "changes": [
+      {
+        "path": "./usr/lib/libGL.so.1.7.0",
+        "before": "531e3dc809281feadcc2120abc6d9f88025d92d567ac32eed9c376bd9e4e04f6",
+        "after": "749a7a24f257f5e6a6e364c8d8e0b686d3adbfc892bc61f892399c96ed37f62f",
+        "bytes": 14379544
+      }
+    ],
+    "source_sha256": "614b1edc8e47c57b2cbb2d96f9c7ab5f5b1a89038de618a58b2faf9c64380e09",
+    "derived_sha256": "3d1cf320b381d4a013cf647c3292e963b04fee88a39bf3ede826181781d5f444"
+  },
+  {
+    "asset": "graphics_driver/vortek-2.1.tzst",
+    "changes": [
+      {
+        "path": "./usr/share/vulkan/icd.d/vortek_icd.aarch64.json",
+        "before": "f96553f9812ff28c9a9db8b3c1eb19e320f3155bb757e07e87d5a03a7f0ab3cf",
+        "after": "177876bf5725ed00837ee78a4bafd30b7a03957cfc2dd6813d4948deb1ff7838",
+        "bytes": 179
+      },
+      {
+        "path": "./usr/lib/libvulkan_vortek.so",
+        "before": "c9ac8f42ee387c4b3c5c4c9f9882c81d40bf7436309518145291e52391d0194f",
+        "after": "3044f1867fb2958cdcb1e208504d4c78e3cf0e4182ffa9b9b01e22a884d4a354",
+        "bytes": 423088
+      }
+    ],
+    "source_sha256": "505e5089371d8698184a3722d8672628b8ef1aa0a201efa6bf1f8d6163cc08cf",
+    "derived_sha256": "48c8b12fb8bc7bcebd7491cf33ac29abd36718fb761a5ec293bc8b6b950b2262"
+  },
+  {
+    "asset": "rootfs_patches.tzst",
+    "changes": [
+      {
+        "path": "./usr/lib/alsa-lib/libasound_module_pcm_android_aserver.so",
+        "before": "209927b86066863fbe4f3607273577d4af1534036d3b5b59f87b882b15f3346c",
+        "after": "0fc82e72fd73d0a6620b973d57880bef9788de73dc9abe797bbc8263bbcfdc39",
+        "bytes": 73216
+      }
+    ],
+    "source_sha256": "49ab7a5158ef7ccff5ae96dfd539df48483454ed11c0d6788a4f95e0104c864a",
+    "derived_sha256": "bb11c721b354224f66152b08fea2256e366b84789ce149d494dafa35ba79399b"
+  }
+]

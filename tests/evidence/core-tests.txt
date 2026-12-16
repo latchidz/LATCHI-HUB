@@ -1,0 +1,40 @@
+PASS performance is 540p, not a fake FPS target
+PASS balanced fallback
+PASS compatibility fallback
+PASS unsupported configuration rejected
+PASS default uses upstream Adreno OpenGL path
+PASS Zink remains selectable as compatibility alternative
+PASS EXE must stay inside selected game directory
+PASS subdirectory EXE preserves parent game data
+PASS traversal segments rejected
+PASS all control characters rejected
+PASS relative executable paths rejected
+PASS control characters rejected
+PASS Unicode/space-safe absolute game path accepted
+PASS import folder names cannot traverse
+PASS Arabic ZIP roundtrip
+PASS ZIP traversal rejected
+PASS extra executable entry rejected
+PASS decompression bomb rejected
+PASS invalid archive rejected
+PASS fullscreen maps both lower-right axes exactly
+PASS fullscreen center maps to guest center
+PASS fit keeps aspect and removes letterbox from touch origin
+PASS actual affine matrix matches fit geometry
+PASS automatic 720p uses physical landscape aspect
+PASS automatic screen token resolves before Wine receives dimensions
+PASS thermal threshold limited to owner-requested safe choices
+PASS battery tenths converted to real Celsius
+PASS missing battery sensor stays unknown
+PASS cutoff boundary is exact
+PASS Android critical thermal status stops without a battery value
+PASS valid future signed-update metadata accepted for download validation
+PASS no same-version or downgrade update
+PASS no cleartext or credential-query update URL
+PASS updates restricted to owner's repository and standard HTTPS
+PASS oversized update blocked before allocation
+PASS foreign package and malformed digest blocked
+PASS ARM64 update compatible with declared Android version
+PASS updates requiring a newer Android version are not offered
+PASS incompatible or unknown device ABI is not offered an update
+TOTAL 39 PASS

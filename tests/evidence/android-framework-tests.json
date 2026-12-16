@@ -1,0 +1,158 @@
+{
+  "version": "0.2.0",
+  "total_tests": 23,
+  "suites": [
+    {
+      "suite": "com.winlator.latchi.HubFeatureTests",
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "cases": [
+        {
+          "name": "oneTapLanguageAlsoLocalizesAdvancedFrameworkResources",
+          "seconds": 2.057,
+          "state": "PASS"
+        },
+        {
+          "name": "batteryWatchdogTripsOnlyOnceAndUnregisters",
+          "seconds": 0.108,
+          "state": "PASS"
+        },
+        {
+          "name": "updateFileProviderAndPendingPathAreBounded",
+          "seconds": 0.098,
+          "state": "PASS"
+        },
+        {
+          "name": "upgradePreservesOldGameSettingsAndFreshInstallsDefaultTo720p",
+          "seconds": 0.043,
+          "state": "PASS"
+        },
+        {
+          "name": "gameActivityIsLandscapeOnlyAndLibraryRotationIsSeparate",
+          "seconds": 2.257,
+          "state": "PASS"
+        },
+        {
+          "name": "hudUsesBatteryValueAndRespondsToRealPreferences",
+          "seconds": 0.305,
+          "state": "PASS"
+        },
+        {
+          "name": "invalidThermalAndHudPreferencesAreRejectedAtomically",
+          "seconds": 0.026,
+          "state": "PASS"
+        },
+        {
+          "name": "allBaselineArchivesAndRuntimeAreAvailableOffline",
+          "seconds": 0.92,
+          "state": "PASS"
+        },
+        {
+          "name": "optionalComponentDeletionDoesNotTouchGamesOrFollowLinks",
+          "seconds": 0.027,
+          "state": "PASS"
+        },
+        {
+          "name": "hudThermalLanguageBackupRoundtripAndNoUpdaterState",
+          "seconds": 0.032,
+          "state": "PASS"
+        },
+        {
+          "name": "updaterRequiresSameIdentityNewerVersionAndSigningCertificate",
+          "seconds": 0.043,
+          "state": "PASS"
+        }
+      ]
+    },
+    {
+      "suite": "com.winlator.latchi.HubModernUiTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "cases": [
+        {
+          "name": "bilingualPosterLibraryDetailsProfilesAndRotation",
+          "seconds": 10.638,
+          "state": "PASS"
+        },
+        {
+          "name": "gameSidebarAndHudAreNativeAndScrollable",
+          "seconds": 0.924,
+          "state": "PASS"
+        }
+      ]
+    },
+    {
+      "suite": "com.winlator.latchi.HubTests",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "cases": [
+        {
+          "name": "invalidLibraryDoesNotReplaceMemoryOrDisk",
+          "seconds": 1.687,
+          "state": "PASS"
+        },
+        {
+          "name": "dashboardGuestSplashSettingsAndRotation",
+          "seconds": 2.797,
+          "state": "PASS"
+        },
+        {
+          "name": "interruptedRestoreRollsBackOnStartup",
+          "seconds": 0.038,
+          "state": "PASS"
+        },
+        {
+          "name": "oldDashboardBackupStillImportsWithoutTouchingControls",
+          "seconds": 0.043,
+          "state": "PASS"
+        },
+        {
+          "name": "gameFolderAndDosSubdirectoryArePreserved",
+          "seconds": 0.049,
+          "state": "PASS"
+        },
+        {
+          "name": "invalidCustomizationsCannotPartiallyRestore",
+          "seconds": 0.037,
+          "state": "PASS"
+        },
+        {
+          "name": "rootfsExtractionRelocationContainerAndRetryOnHost",
+          "seconds": 3.264,
+          "state": "PASS"
+        },
+        {
+          "name": "controlsRescaleOnPortraitLandscapeChange",
+          "seconds": 0.036,
+          "state": "PASS"
+        },
+        {
+          "name": "settingsControlsAndPreferencesRoundTrip",
+          "seconds": 0.061,
+          "state": "PASS"
+        },
+        {
+          "name": "localScanDoesNotLoopOrEscapeThroughSymlinks",
+          "seconds": 0.022,
+          "state": "PASS"
+        }
+      ]
+    }
+  ],
+  "simulated_android_sdks": [
+    28,
+    35
+  ],
+  "physical_phone_tested": false,
+  "arm_jni_or_wine_executed": false,
+  "game_performance_or_thermal_timing_measured": false,
+  "package_installer_checks_use_synthetic_metadata": true,
+  "resource_translations_arabic": 313,
+  "legacy_nontranslatable_annotations_intentionally_overridden_in_arabic": 18
+}

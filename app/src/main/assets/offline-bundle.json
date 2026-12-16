@@ -1,0 +1,132 @@
+{
+  "rootfs_asset": "runtime/rootfs.tzst",
+  "rootfs_sha256": "aeea2938cc63b0708cb2da999b5a0e3915229b6ab4eac13de061c87f34ffc1dc",
+  "first_run_requires_network": false,
+  "components": [
+    {
+      "asset": "box64/box64-0.4.4.tzst",
+      "bytes": 5242504,
+      "sha256": "3a025827a70ece1ee5e299f0f8866459915b8eb211da6c976dc2106d587f4301"
+    },
+    {
+      "asset": "container_pattern.tzst",
+      "bytes": 9662051,
+      "sha256": "9e5e653351a33aba94fbafb6b2a92da1c81d84876123bdf428570ec889be9631"
+    },
+    {
+      "asset": "dxwrapper/cnc-ddraw-6.6/ddraw.tzst",
+      "bytes": 166133,
+      "sha256": "eabb2d59ce7060767996d0c9597ee8772059126a3af01698e59a5e7905e49867"
+    },
+    {
+      "asset": "dxwrapper/d7vk-1.11.tzst",
+      "bytes": 2839791,
+      "sha256": "c737c5ec4c6d4bbbad4e9eafdcc22efda34ae4c274713b40246b3a5fb472c05d"
+    },
+    {
+      "asset": "dxwrapper/d8vk-1.0.tzst",
+      "bytes": 1851455,
+      "sha256": "da30a104f83f619214a3bc67c971434837e1a11ca30703d0f79041a93f2be246"
+    },
+    {
+      "asset": "dxwrapper/dxvk-1.10.3.tzst",
+      "bytes": 3554248,
+      "sha256": "18ed7c263e0d52c4bbd0e7345b4f22908c10966f37d7d6d80c639ec45123075a"
+    },
+    {
+      "asset": "dxwrapper/dxvk-2.4.1.tzst",
+      "bytes": 4322727,
+      "sha256": "897cc48500241006c15c62f200e9a6e1ea8a674bd285da25df6f68fdcdbfe42e"
+    },
+    {
+      "asset": "dxwrapper/vkd3d-2.14.1.tzst",
+      "bytes": 2359119,
+      "sha256": "354b43b84df136683c7ad9cb80e125b4a357de7459fab9ac8b56d5fe4a617687"
+    },
+    {
+      "asset": "graphics_driver/gladio-1.1.tzst",
+      "bytes": 125412,
+      "sha256": "02a4158bc302b782b002af4a177f9284ff4ad077804bcf90391b8646f2bfefd7"
+    },
+    {
+      "asset": "graphics_driver/turnip-26.2.0.tzst",
+      "bytes": 2980463,
+      "sha256": "26973f744b86b4cae0b835c134824fbdbc8c56223439efb012d38de3625615f5"
+    },
+    {
+      "asset": "graphics_driver/virgl-23.1.9.tzst",
+      "bytes": 3937260,
+      "sha256": "3d1cf320b381d4a013cf647c3292e963b04fee88a39bf3ede826181781d5f444"
+    },
+    {
+      "asset": "graphics_driver/vortek-2.1.tzst",
+      "bytes": 144419,
+      "sha256": "48c8b12fb8bc7bcebd7491cf33ac29abd36718fb761a5ec293bc8b6b950b2262"
+    },
+    {
+      "asset": "graphics_driver/zink-22.2.5.tzst",
+      "bytes": 3874501,
+      "sha256": "b9fc365f894a4b837cfd97861972e95c680b5e744691b508f49b9a06d9e3153c"
+    },
+    {
+      "asset": "pulseaudio.tzst",
+      "bytes": 45548,
+      "sha256": "a31d331e1f1ec514d8287b830c1668c1d65a9b34c21010bd918eca43d2f4947f"
+    },
+    {
+      "asset": "rootfs_patches.tzst",
+      "bytes": 4450058,
+      "sha256": "bb11c721b354224f66152b08fea2256e366b84789ce149d494dafa35ba79399b"
+    },
+    {
+      "asset": "runtime/rootfs.tzst",
+      "bytes": 65254618,
+      "sha256": "aeea2938cc63b0708cb2da999b5a0e3915229b6ab4eac13de061c87f34ffc1dc"
+    },
+    {
+      "asset": "wincomponents/direct3d.tzst",
+      "bytes": 31207067,
+      "sha256": "149d55436e050bfa3fe8caf650cb97ddb2bc9fa99cd96869bd2bc4977b708fb5"
+    },
+    {
+      "asset": "wincomponents/directmusic.tzst",
+      "bytes": 337109,
+      "sha256": "eb906732d14766641edfae0b2d722c36f4632de7fa321a5844037115b513b77e"
+    },
+    {
+      "asset": "wincomponents/directplay.tzst",
+      "bytes": 429728,
+      "sha256": "70eb81449230af66286f5b4d5922dca13057600c35d4cdfe91930e966c2386d9"
+    },
+    {
+      "asset": "wincomponents/directshow.tzst",
+      "bytes": 2209278,
+      "sha256": "aa682b7ee6e5903e4571bfe5a8dc9b05d0a9f05cd860cfdc810f2ddd3745e9b4"
+    },
+    {
+      "asset": "wincomponents/directsound.tzst",
+      "bytes": 434853,
+      "sha256": "72f0e880eef1387a55602ac02b07ef26778d23c2f70d931bd2d13e92f8dc99d4"
+    },
+    {
+      "asset": "wincomponents/vcrun2005.tzst",
+      "bytes": 1190943,
+      "sha256": "6ae9f3c22fecbc5dc2cee99354ff52587523663275f02bdfbf4ed36b91d2d90a"
+    },
+    {
+      "asset": "wincomponents/vcrun2010.tzst",
+      "bytes": 1038731,
+      "sha256": "9def7b4b5c31c839d155f05e372e0e9ce4968b57f815c1abf93b7735e7d0ceb7"
+    },
+    {
+      "asset": "wincomponents/wmdecoder.tzst",
+      "bytes": 1717472,
+      "sha256": "a2ca365cc43265680ee71a7b13a4626ed02368feec135571fb841c7b4abf62d1"
+    },
+    {
+      "asset": "wincomponents/xaudio.tzst",
+      "bytes": 2681573,
+      "sha256": "128ab3f25a74ff371d381cc0e028e8e2101f72e434ff46b85f629921ee0e2683"
+    }
+  ]
+}

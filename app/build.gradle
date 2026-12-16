@@ -1,0 +1,65 @@
+apply plugin: 'com.android.application'
+android {
+    namespace 'com.winlator'
+    compileSdk 35
+    buildToolsVersion '35.0.0'
+    defaultConfig {
+        applicationId 'dz.latchi.gh'
+        minSdkVersion 26
+        // The upstream Wine executable model needs legacy target behaviour.
+        // This does not claim Android/ColorOS runtime certification.
+        targetSdkVersion 28
+        // Preserve ordering above upstream container-migration revisions.
+        versionCode 33002
+        versionName '0.2.0'
+        ndk { abiFilters 'arm64-v8a' }
+        externalNativeBuild { cmake { arguments '-DANDROID_STL=c++_shared', '-DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON' } }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    signingConfigs {
+        personal {
+            storeFile file(System.getenv('LATCHI_GAME_KEYSTORE') ?: '../.cache/signing/release.jks')
+            storePassword System.getenv('LATCHI_GAME_STOREPASS')
+            keyAlias 'latchi-gamehub'
+            keyPassword System.getenv('LATCHI_GAME_KEYPASS')
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.personal
+            ndk { abiFilters 'arm64-v8a' }
+        }
+        debug { minifyEnabled false; ndk { abiFilters 'arm64-v8a' } }
+    }
+    ndkVersion '28.2.13676358'
+    externalNativeBuild { cmake { version '3.22.1'; path 'src/main/cpp/CMakeLists.txt' } }
+    sourceSets { main { assets.srcDirs = ['../.cache/assets', 'src/main/assets'] } }
+    testOptions {
+        unitTests.includeAndroidResources = true
+        unitTests.all {
+            // Robolectric materializes APK asset mappings in the host heap; keep room for the embedded rootfs.
+            maxHeapSize = '384m'; maxParallelForks = 1; forkEvery = 1
+            jvmArgs '-XX:MaxMetaspaceSize=160m', '-XX:ActiveProcessorCount=2', '-XX:ReservedCodeCacheSize=64m', '-XX:MaxDirectMemorySize=128m'
+            def tempDir = rootProject.file('.cache/test-tmp'); tempDir.mkdirs()
+            systemProperty 'java.io.tmpdir', tempDir.absolutePath
+            systemProperty 'robolectric.dependency.repo.url', 'https://repo.maven.apache.org/maven2'
+        }
+    }
+    aaptOptions { noCompress 'tzst' }
+    packagingOptions { jniLibs { useLegacyPackaging = true; pickFirsts += ['**/libc++_shared.so'] } }
+    lint { abortOnError true; checkReleaseBuilds true; disable 'ExpiredTargetSdkVersion','OldTargetApi' }
+}
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.4.0'
+    implementation 'androidx.preference:preference:1.2.1'
+    implementation 'com.google.android.material:material:1.4.0'
+    implementation 'com.github.luben:zstd-jni:1.5.7-12@aar'
+    implementation 'org.tukaani:xz:1.12'
+    implementation 'org.apache.commons:commons-compress:1.28.0'
+    implementation 'androidx.lifecycle:lifecycle-process:2.5.1'
+    implementation 'androidx.documentfile:documentfile:1.0.1'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.17'
+    testRuntimeOnly 'com.github.luben:zstd-jni:1.5.7-12@jar'
+}

@@ -1,0 +1,31 @@
+<resources>
+    <style name="LatchiHubTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#0A0E12</item>
+        <item name="android:navigationBarColor">#0A0E12</item>
+        <item name="android:windowBackground">#0A0E12</item>
+        <item name="colorAccent">#73E7BB</item>
+        <item name="colorPrimary">#73E7BB</item>
+        <item name="colorOnPrimary">#0A0E12</item>
+        <item name="colorSurface">#141B22</item>
+        <item name="colorOnSurface">#EEF5F2</item>
+        <item name="android:colorBackground">#0A0E12</item>
+        <item name="android:colorBackgroundFloating">#141B22</item>
+        <item name="android:textColorPrimary">#EEF5F2</item>
+        <item name="android:textColorSecondary">#91A3AD</item>
+        <item name="alertDialogTheme">@style/LatchiHubDialogTheme</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="LatchiHubDialogTheme" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="colorSurface">#141B22</item>
+        <item name="colorOnSurface">#EEF5F2</item>
+        <item name="android:colorBackground">#141B22</item>
+        <item name="android:colorBackgroundFloating">#141B22</item>
+        <item name="android:textColorPrimary">#EEF5F2</item>
+        <item name="android:textColorSecondary">#91A3AD</item>
+        <item name="colorAccent">#73E7BB</item>
+        <item name="colorPrimary">#73E7BB</item>
+        <item name="colorOnPrimary">#0A0E12</item>
+    </style>
+</resources>

@@ -1,0 +1,797 @@
+{
+  "application": "LATCHI GameHub",
+  "version": "0.1.0-alpha1",
+  "version_code": 33001,
+  "application_id": "dz.latchi.gh",
+  "namespace": "com.winlator",
+  "abi": "arm64-v8a",
+  "minimum_sdk": 26,
+  "target_sdk": 28,
+  "compile_sdk": 35,
+  "apk": {
+    "filename": "LATCHI-GameHub-Android-arm64-v0.1.0-alpha1.apk",
+    "bytes": 98711094,
+    "sha256": "fe8dd92514cf892129b4ecef465b410d95c48da87de17e62709568777410716d",
+    "zip_crc": "PASS",
+    "zipalign_4byte": "PASS",
+    "v2_signature": "PASS",
+    "signer_certificate_sha256": "5e4f51c2f75fd527fa632507f1fbe77b27a4cfd19d9feab16964d9fdfad49869",
+    "separate_personal_signing_key": true
+  },
+  "upstream": {
+    "repository": "brunodev85/winlator-app",
+    "commit": "3981d86efa4f333b2a34a7da8b6521476cd8c8b9",
+    "source_archive_sha256": "9b0a026546d87e13a5622d05c65b513d651226a53f4add822f26909411703ba4",
+    "source_version": "11.2",
+    "research_reference_date": "2026-10-09"
+  },
+  "bootstrap": {
+    "download_bytes": 65254618,
+    "download_sha256": "aeea2938cc63b0708cb2da999b5a0e3915229b6ab4eac13de061c87f34ffc1dc",
+    "manifest_relocated_rootfs_files": 165,
+    "derived_asset_archives": 7,
+    "device_execution_tested": false
+  },
+  "verification": {
+    "release_build": "PASS",
+    "core_java_checks": 19,
+    "robolectric_suites": [
+      {
+        "name": "com.winlator.latchi.HubModernUiTest",
+        "tests": "1",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0"
+      },
+      {
+        "name": "com.winlator.latchi.HubTests",
+        "tests": "10",
+        "skipped": "0",
+        "failures": "0",
+        "errors": "0"
+      }
+    ],
+    "lint": {
+      "Warning": 491
+    },
+    "native_dt_needed_closure_apk_api26": "PASS",
+    "native_strong_symbol_audit_unresolved": [],
+    "private_original_portraits_or_signing_files_in_apk": false
+  },
+  "assets": {
+    "runtime-relocations.json": {
+      "bytes": 41557,
+      "sha256": "6dc2c9422099b17d84799072d842f9ed88f8113c2b8bb335002a2b8160156d50"
+    },
+    "derived-components.json": {
+      "bytes": 3839,
+      "sha256": "89fd9ba20eb74c3ad1ace8233594bc54e9ea49fa4b2389c1b09d7bc119d98aa1"
+    },
+    "upstream-provenance.json": {
+      "bytes": 223,
+      "sha256": "11f5340b5cb2a5b4dea0a0f7dfeffbd6c53f23b970642a0a0569d930906711de"
+    },
+    "splash-landscape.webp": {
+      "bytes": 35344,
+      "sha256": "7c5bbb041f83ad2f652c9ef767431f69e36ed8dea5b9e1934aa12cc969bb4dfe"
+    },
+    "splash-portrait.webp": {
+      "bytes": 57100,
+      "sha256": "7be79270796a20f9da209b7e6515cdd78457771e9877909cbf454e099eaffc15"
+    },
+    "WINLATOR-LICENSE.txt": {
+      "bytes": 26526,
+      "sha256": "20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331"
+    },
+    "THIRD-PARTY-NOTICES.txt": {
+      "bytes": 4472,
+      "sha256": "faa3ac6270b294122f5798f1a4f36460e6f3c4f7a51ebac8a09c178b9a3f4242"
+    },
+    "LATCHI-NOTICE.txt": {
+      "bytes": 765,
+      "sha256": "192d192526869eb8bdbe4a466bf1478aa2058c256c880ca6be1d752b9c61f192"
+    }
+  },
+  "native_libraries": {
+    "libFLAC.so": {
+      "bytes": 238784,
+      "sha256": "424cc5cc2ba48e0f451275147f43301eec0d372d6e8aa0a4de8970cf299ef2f0",
+      "load_alignments": [
+        "0x1000",
+        "0x1000",
+        "0x1000"
+      ],
+      "all_load_segments_at_least_16kb": false,
+      "needed": [
+        "libm.so",
+        "libogg.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libc++_shared.so": {
+      "bytes": 1292896,
+      "sha256": "4e2dcc0b0beae5c9dcbf25d90400a4de203cbffbfae6526d4be7befa88a77c09",
+      "load_alignments": [
+        "0x4000",
+        "0x4000",
+        "0x4000",
+        "0x4000"
+      ],
+      "all_load_segments_at_least_16kb": true,
+      "needed": [
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libfile_redirect_hook.so": {
+      "bytes": 4032,
+      "sha256": "b0fbd698d8334f28a429308ca5ac789ecc880c7a94f02031f7ba9bf6f1080b95",
+      "load_alignments": [
+        "0x4000",
+        "0x4000"
+      ],
+      "all_load_segments_at_least_16kb": true,
+      "needed": [
+        "libhook_impl.so",
+        "libandroid.so",
+        "libdl.so",
+        "liblog.so",
+        "libm.so",
+        "libc++_shared.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libfluidsynth-assetloader.so": {
+      "bytes": 6136,
+      "sha256": "115f5c16ea4d62286d82820de5206abd5add4627eb66ce3fd0da23574c5f5569",
+      "load_alignments": [
+        "0x1000",
+        "0x1000",
+        "0x1000"
+      ],
+      "all_load_segments_at_least_16kb": false,
+      "needed": [
+        "libfluidsynth.so",
+        "liblog.so",
+        "libandroid.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libfluidsynth.so": {
+      "bytes": 444744,
+      "sha256": "249b10a127da856f8de3e9717cb087009cc652ee91f6b2228eac5fa706372d77",
+      "load_alignments": [
+        "0x1000",
+        "0x1000",
+        "0x1000"
+      ],
+      "all_load_segments_at_least_16kb": false,
+      "needed": [
+        "libm.so",
+        "libomp.so",
+        "libglib-2.0.so",
+        "libgthread-2.0.so",
+        "libsndfile.so",
+        "libinstpatch-1.0.so",
+        "libgobject-2.0.so",
+        "liboboe.so",
+        "libandroid.so",
+        "liblog.so",
+        "libOpenSLES.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libgio-2.0.so": {
+      "bytes": 1583888,
+      "sha256": "1b833fb967767fa19549879ad91b84411784c1b1df52d1078ba6e512dcca9be2",
+      "load_alignments": [
+        "0x1000",
+        "0x1000",
+        "0x1000",
+        "0x1000"
+      ],
+      "all_load_segments_at_least_16kb": false,
+      "needed": [
+        "libglib-2.0.so",
+        "libgobject-2.0.so",
+        "libgmodule-2.0.so",
+        "libz.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libgladiorenderer.so": {
+      "bytes": 300056,
+      "sha256": "2fac7da34357bdf43161dae924122abfdf44213bca49f4caa9e25ecc25825f8b",
+      "load_alignments": [
+        "0x4000",
+        "0x4000",
+        "0x4000"
+      ],
+      "all_load_segments_at_least_16kb": true,
+      "needed": [
+        "libwinlator.so",
+        "liblog.so",
+        "libandroid.so",
+        "libEGL.so",
+        "libGLESv2.so",
+        "libGLESv3.so",
+        "libjnigraphics.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libglib-2.0.so": {
+      "bytes": 2200640,
+      "sha256": "6e0ea0622670ae797551c135630f624855a975382042e1199a5c45a34e4ea4c7",
+      "load_alignments": [
+        "0x1000",
+        "0x1000",
+        "0x1000",
+        "0x1000"
+      ],
+      "all_load_segments_at_least_16kb": false,
+      "needed": [
+        "libpcre.so",
+        "libm.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libgmodule-2.0.so": {
+      "bytes": 11456,
+      "sha256": "789b355570ecb8964a3352cf079b1ffbf054e18e132787f951e097f4edf55bdb",
+      "load_alignments": [
+        "0x1000",
+        "0x1000",
+        "0x1000",
+        "0x1000"
+      ],
+      "all_load_segments_at_least_16kb": false,
+      "needed": [
+        "libglib-2.0.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libgobject-2.0.so": {
+      "bytes": 379536,
+      "sha256": "65cd756aafdb56b7a0e4ae755d267bca67c6a5a24e84730e542961fa85eae2c9",
+      "load_alignments": [
+        "0x1000",
+        "0x4000",
+        "0x1000",
+        "0x1000"
+      ],
+      "all_load_segments_at_least_16kb": false,
+      "needed": [
+        "libglib-2.0.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libgsl_alloc_hook.so": {
+      "bytes": 4344,
+      "sha256": "3c87cc40396668e0c9a2e352df175ed10e865cfbbd2fca8290ceeeea7da0804b",
+      "load_alignments": [
+        "0x4000",
+        "0x4000"
+      ],
+      "all_load_segments_at_least_16kb": true,
+      "needed": [
+        "libhook_impl.so",
+        "libandroid.so",
+        "libdl.so",
+        "liblog.so",
+        "libm.so",
+        "libc++_shared.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libgthread-2.0.so": {
+      "bytes": 4256,
+      "sha256": "844da391afcc0d7220e3adcf20a6ea8de17e30a42a88ad988ae21f2274f8f4c7",
+      "load_alignments": [
+        "0x1000",
+        "0x1000",
+        "0x1000"
+      ],
+      "all_load_segments_at_least_16kb": false,
+      "needed": [
+        "libglib-2.0.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libhook_impl.so": {
+      "bytes": 38760,
+      "sha256": "31d4bca41192ff7653d6da967c2c73b20b29e8653fda889907ca3f14d73d2fe6",
+      "load_alignments": [
+        "0x4000",
+        "0x4000",
+        "0x4000"
+      ],
+      "all_load_segments_at_least_16kb": true,
+      "needed": [
+        "liblog.so",
+        "libandroid.so",
+        "libdl.so",
+        "libm.so",
+        "libc++_shared.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libinstpatch-1.0.so": {
+      "bytes": 832264,
+      "sha256": "ad900fd1442a69382750d99575b73bc9e51d7337090b876a3ec4d4430f46544c",
+      "load_alignments": [
+        "0x1000",
+        "0x1000",
+        "0x1000"
+      ],
+      "all_load_segments_at_least_16kb": false,
+      "needed": [
+        "libgobject-2.0.so",
+        "libgthread-2.0.so",
+        "libglib-2.0.so",
+        "libsndfile.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libltdl.so": {
+      "bytes": 34424,
+      "sha256": "9edbccc42de49244d42a5e8fdc001828cf5a5512f1705419bcd96e23783c2998",
+      "load_alignments": [
+        "0x1000",
+        "0x1000"
+      ],
+      "all_load_segments_at_least_16kb": false,
+      "needed": [
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libmain_hook.so": {
+      "bytes": 4248,
+      "sha256": "85f4fec61e49a34b8be6ef7a15193c38b0b83768ff43c043befafc761693d661",
+      "load_alignments": [
+        "0x4000",
+        "0x4000"
+      ],
+      "all_load_segments_at_least_16kb": true,
+      "needed": [
+        "libhook_impl.so",
+        "libandroid.so",
+        "libdl.so",
+        "liblog.so",
+        "libm.so",
+        "libc++_shared.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libmidihandler.so": {
+      "bytes": 8384,
+      "sha256": "cbb40b82c5dbadd08f1c2e6e42bd68192bde9fb272399a30f15cedf3889e5f22",
+      "load_alignments": [
+        "0x4000",
+        "0x4000"
+      ],
+      "all_load_segments_at_least_16kb": true,
+      "needed": [
+        "libFLAC.so",
+        "libfluidsynth-assetloader.so",
+        "libgio-2.0.so",
+        "libglib-2.0.so",
+        "libgmodule-2.0.so",
+        "libgobject-2.0.so",
+        "libgthread-2.0.so",
+        "libinstpatch-1.0.so",
+        "liboboe.so",
+        "libogg.so",
+        "libopus.so",
+        "libpcre.so",
+        "libpcreposix.so",
+        "libsndfile.so",
+        "libvorbis.so",
+        "libvorbisenc.so",
+        "libvorbisfile.so",
+        "libfluidsynth.so",
+        "liblog.so",
+        "libomp.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "liboboe.so": {
+      "bytes": 275984,
+      "sha256": "3d347fb08cf5b2a72958c877306d9d9b4d531123d9bddd3b595999a61308012a",
+      "load_alignments": [
+        "0x1000",
+        "0x1000",
+        "0x1000"
+      ],
+      "all_load_segments_at_least_16kb": false,
+      "needed": [
+        "liblog.so",
+        "libOpenSLES.so",
+        "libm.so",
+        "libc++_shared.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libogg.so": {
+      "bytes": 29752,
+      "sha256": "825ea7dd94cdbb7365fc15e8dbae9b6286a11da3179bd554dc9ace15c1f4c759",
+      "load_alignments": [
+        "0x1000",
+        "0x1000"
+      ],
+      "all_load_segments_at_least_16kb": false,
+      "needed": [
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libomp.so": {
+      "bytes": 965024,
+      "sha256": "f30aa5c388ff0cc9d6c06962981d024dc52797fadb26e6ef4cd84f5e4bdc4643",
+      "load_alignments": [
+        "0x4000",
+        "0x4000",
+        "0x4000",
+        "0x4000"
+      ],
+      "all_load_segments_at_least_16kb": true,
+      "needed": [
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libopus.so": {
+      "bytes": 400048,
+      "sha256": "9f0264e38920969573eeb3bfd4d34cfb4e702075cda0c5af65a92bdf28a17caf",
+      "load_alignments": [
+        "0x1000",
+        "0x1000"
+      ],
+      "all_load_segments_at_least_16kb": false,
+      "needed": [
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libpcre.so": {
+      "bytes": 237464,
+      "sha256": "23450b00bec9c9ada75e2475bc39acbe7c0ed1d38b83f71b36d2d01153a7f3e0",
+      "load_alignments": [
+        "0x1000",
+        "0x1000",
+        "0x1000"
+      ],
+      "all_load_segments_at_least_16kb": false,
+      "needed": [
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libpcreposix.so": {
+      "bytes": 7336,
+      "sha256": "35eee26caf1c59f71a0b16473ac044d7912c5b15cd38b7671c0a2ef27cce65cb",
+      "load_alignments": [
+        "0x1000",
+        "0x1000"
+      ],
+      "all_load_segments_at_least_16kb": false,
+      "needed": [
+        "libpcre.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libpulse.so": {
+      "bytes": 293456,
+      "sha256": "3a97a458ffc70732d167855bc97c7dea39cb338bfa7d74d4c851ab27f2ec2d54",
+      "load_alignments": [
+        "0x1000",
+        "0x1000"
+      ],
+      "all_load_segments_at_least_16kb": false,
+      "needed": [
+        "libpulsecommon-13.0.so",
+        "libsndfile.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libpulseaudio.so": {
+      "bytes": 67416,
+      "sha256": "a9511cd0984a12f235752af98c11f8a31971b10c1d62da324996d8c8a7e1d0c1",
+      "load_alignments": [
+        "0x1000",
+        "0x1000"
+      ],
+      "all_load_segments_at_least_16kb": false,
+      "needed": [
+        "libpulsecore-13.0.so",
+        "libpulse.so",
+        "libpulsecommon-13.0.so",
+        "libsndfile.so",
+        "libltdl.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libpulsecommon-13.0.so": {
+      "bytes": 415400,
+      "sha256": "c008c397967eb26fbc9bb1164998d8b62dc79179c8be27f299d5375f177981e1",
+      "load_alignments": [
+        "0x1000",
+        "0x1000"
+      ],
+      "all_load_segments_at_least_16kb": false,
+      "needed": [
+        "libsndfile.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libpulsecore-13.0.so": {
+      "bytes": 547264,
+      "sha256": "06bc87b6f725ee2e405648bc375eb7c3c2569731eae8d37ad8ccd31e8fa7f865",
+      "load_alignments": [
+        "0x1000",
+        "0x1000"
+      ],
+      "all_load_segments_at_least_16kb": false,
+      "needed": [
+        "libltdl.so",
+        "libpulse.so",
+        "libpulsecommon-13.0.so",
+        "libsndfile.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libsndfile.so": {
+      "bytes": 403392,
+      "sha256": "2df0fde1f7bbc4b9839e890ff8ab5dd3b73c82e31eb140be4f804c3dcb44fc2f",
+      "load_alignments": [
+        "0x1000",
+        "0x1000"
+      ],
+      "all_load_segments_at_least_16kb": false,
+      "needed": [
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libvirglrenderer.so": {
+      "bytes": 426904,
+      "sha256": "00a1b5ec92ed6a942fd051f732f0a851ee07337e3630fa73fb214d52904df7a7",
+      "load_alignments": [
+        "0x4000",
+        "0x4000",
+        "0x4000"
+      ],
+      "all_load_segments_at_least_16kb": true,
+      "needed": [
+        "libwinlator.so",
+        "liblog.so",
+        "libandroid.so",
+        "libEGL.so",
+        "libGLESv2.so",
+        "libGLESv3.so",
+        "libjnigraphics.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libvorbis.so": {
+      "bytes": 187440,
+      "sha256": "19af3f1d7729df0a622954f888547fe8d666fa2ac5e5024d15c4fc6fbe388f86",
+      "load_alignments": [
+        "0x1000",
+        "0x1000"
+      ],
+      "all_load_segments_at_least_16kb": false,
+      "needed": [
+        "libogg.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libvorbisenc.so": {
+      "bytes": 653632,
+      "sha256": "fae98bd7fc1d5bfb04fb018a3db18e9b069276433d1e56b114d88d3cf242b8c9",
+      "load_alignments": [
+        "0x1000",
+        "0x1000",
+        "0x1000"
+      ],
+      "all_load_segments_at_least_16kb": false,
+      "needed": [
+        "libvorbis.so",
+        "libogg.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libvorbisfile.so": {
+      "bytes": 31312,
+      "sha256": "b9a04c491d8dfcf15ebbdbfcc396f8a4dd8e3d5bf45dd1c93120fc8b36b16fdf",
+      "load_alignments": [
+        "0x1000",
+        "0x1000"
+      ],
+      "all_load_segments_at_least_16kb": false,
+      "needed": [
+        "libvorbis.so",
+        "libogg.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libvortekrenderer.so": {
+      "bytes": 327000,
+      "sha256": "d224c401ae1b22e46dbc8243ab5166057d70c04474dc8f3d73233e2c11ee9f73",
+      "load_alignments": [
+        "0x4000",
+        "0x4000",
+        "0x4000"
+      ],
+      "all_load_segments_at_least_16kb": true,
+      "needed": [
+        "libwinlator.so",
+        "liblog.so",
+        "libandroid.so",
+        "libdl.so",
+        "libjnigraphics.so",
+        "libEGL.so",
+        "libGLESv2.so",
+        "libGLESv3.so",
+        "libm.so",
+        "libc++_shared.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libwinlator.so": {
+      "bytes": 55168,
+      "sha256": "345719cb67b81c2c0dddf79ad07c051f05a29f265395a643eec358cd808fe14a",
+      "load_alignments": [
+        "0x4000",
+        "0x4000",
+        "0x4000"
+      ],
+      "all_load_segments_at_least_16kb": true,
+      "needed": [
+        "liblog.so",
+        "libandroid.so",
+        "libjnigraphics.so",
+        "libEGL.so",
+        "libGLESv2.so",
+        "libGLESv3.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    },
+    "libzstd-jni-1.5.7-12.so": {
+      "bytes": 628680,
+      "sha256": "a1d5e9292697a72222be60bf4cf70375691bdb58f45eb57fad9fe01d0e01ab68",
+      "load_alignments": [
+        "0x4000",
+        "0x4000",
+        "0x4000"
+      ],
+      "all_load_segments_at_least_16kb": true,
+      "needed": [
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "unresolved_strong_symbols_against_apk_and_api26": []
+    }
+  },
+  "limitations": {
+    "phone_installation_tested": false,
+    "android_arm_jni_executed": false,
+    "wine_or_box64_executed": false,
+    "windows_game_tested": false,
+    "fps_measured": false,
+    "guaranteed_30_fps": false,
+    "coloros_certified": false,
+    "full_16kb_page_support_claimed": false,
+    "upstream_prebuilt_libraries_with_sub_16kb_load_segments": [
+      "libFLAC.so",
+      "libfluidsynth-assetloader.so",
+      "libfluidsynth.so",
+      "libgio-2.0.so",
+      "libglib-2.0.so",
+      "libgmodule-2.0.so",
+      "libgobject-2.0.so",
+      "libgthread-2.0.so",
+      "libinstpatch-1.0.so",
+      "libltdl.so",
+      "liboboe.so",
+      "libogg.so",
+      "libopus.so",
+      "libpcre.so",
+      "libpcreposix.so",
+      "libpulse.so",
+      "libpulseaudio.so",
+      "libpulsecommon-13.0.so",
+      "libpulsecore-13.0.so",
+      "libsndfile.so",
+      "libvorbis.so",
+      "libvorbisenc.so",
+      "libvorbisfile.so"
+    ],
+    "settings_zip_excludes": [
+      "games",
+      "game saves",
+      "Wine prefixes",
+      "advanced per-container configurations",
+      "downloaded drivers and runtime components",
+      "custom soundfont files",
+      "Android/SD permissions"
+    ]
+  },
+  "publication": {
+    "gaming_public_repository_or_release_created": false,
+    "private_portrait_published": false
+  }
+}

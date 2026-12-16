@@ -1,0 +1,10 @@
+LATCHI HUB 0.2.0
+Original console-style launcher, game panel and HUD over Winlator 11.2 app commit 3981d86efa4f333b2a34a7da8b6521476cd8c8b9.
+Wine, Box64, DXVK/VKD3D, Mesa Turnip, Vortek, Gladio and other bundled components remain upstream work with their original licences.
+Modified application/native source and rebuild instructions accompany the APK; original app licence: LGPL-2.1 (WINLATOR-LICENSE.txt).
+Independent application ID: dz.latchi.gh; Java/JNI namespace: com.winlator.
+This release preserves the previously owner-tested engine versions; it does not merge or redistribute proprietary GameHub code.
+Offline bootstrap, AR/EN library, local/cached/optional online covers, landscape gameplay, correct fill/fit touch geometry, HUD, battery-temperature guard and optional certificate-checked updates.
+FPS means selected guest X11 surface content updates, RAM means whole-system memory, BAT means battery temperature. These are not display-frame, SoC-temperature or game-only RAM measurements.
+Spatial sharpening and SDR colour looks are not AI, HDR, FSR or frame generation. No universal FPS or full 16KB-page compatibility guarantee.
+Not affiliated with GameSir or the official Winlator project. Original reference photos, signing keys, credentials and user games are not bundled.

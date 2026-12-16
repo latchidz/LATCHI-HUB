@@ -1,0 +1,736 @@
+{
+  "upstream_repository": "brunodev85/winlator-app",
+  "upstream_commit": "3981d86efa4f333b2a34a7da8b6521476cd8c8b9",
+  "original_source_zip_sha256": "9b0a026546d87e13a5622d05c65b513d651226a53f4add822f26909411703ba4",
+  "display_version": "0.2.0",
+  "version_code": 33002,
+  "scope": "Exported application/native source and build/tests/docs only. Runtime payload assets are reacquired by scripts/prepare_assets.py from the hash-pinned upstream archive. This manifest excludes its own self-hash; SOURCE-FILES-SHA256SUMS.txt covers it in the source ZIP.",
+  "added_files": [
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "8fd237c6d1a7924198b775edeeaf12bdd538c99ea9402e86e40e22e8d10fa81c"
+    },
+    {
+      "path": "app/src/main/assets/LATCHI-NOTICE.txt",
+      "sha256": "827471ce56278ddd5388f5b8101768f1f0b36f6b921fdd6f867558e782b882d1"
+    },
+    {
+      "path": "app/src/main/assets/THIRD-PARTY-NOTICES.txt",
+      "sha256": "8fd237c6d1a7924198b775edeeaf12bdd538c99ea9402e86e40e22e8d10fa81c"
+    },
+    {
+      "path": "app/src/main/assets/WINLATOR-LICENSE.txt",
+      "sha256": "20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331"
+    },
+    {
+      "path": "app/src/main/assets/derived-components.json",
+      "sha256": "89fd9ba20eb74c3ad1ace8233594bc54e9ea49fa4b2389c1b09d7bc119d98aa1"
+    },
+    {
+      "path": "app/src/main/assets/offline-bundle.json",
+      "sha256": "42226ba3cf78d05894284f21fcc895d6161a37f4a110e4fa38e5923f6b3f419a"
+    },
+    {
+      "path": "app/src/main/assets/runtime-relocations.json",
+      "sha256": "6dc2c9422099b17d84799072d842f9ed88f8113c2b8bb335002a2b8160156d50"
+    },
+    {
+      "path": "app/src/main/assets/splash-landscape.webp",
+      "sha256": "43acecc30334dd0d574a386fea5e3a19e7b67998160c8df39be0540a0148f340"
+    },
+    {
+      "path": "app/src/main/assets/splash-portrait.webp",
+      "sha256": "a62dac53ebd71cec4c7c862548297c024cd17f71205e6dbae43c8bd125b64b54"
+    },
+    {
+      "path": "app/src/main/assets/upstream-provenance.json",
+      "sha256": "11f5340b5cb2a5b4dea0a0f7dfeffbd6c53f23b970642a0a0569d930906711de"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/latchi/CoverArt.java",
+      "sha256": "bd0952ae4a98e952f785365a86d86bd2dddcf593ef2cf459f27938e9658f306f"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/latchi/DisplayGeometry.java",
+      "sha256": "dd254882069c2e593694939ee29f85666614d31e78fd6df3476945b9040c02d9"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/latchi/GameFiles.java",
+      "sha256": "0250af076fa1c8de9a342bd9b3d04ba945d63d7049412767987e4554d7ea8288"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/latchi/GameHubActivity.java",
+      "sha256": "80c905f92ad6a1f58f23b052193adc6364ceec0b21fc5c95434308a60af7cd68"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/latchi/HubBackup.java",
+      "sha256": "8a684efb3081aa32e902ab54ff8147b6a8eb61f6095e7d775c885be7b2fe2293"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/latchi/HubComponents.java",
+      "sha256": "25937478a1ba449dd03cbe553d67fa6fd776834f56e79b64756cb9f3565ddf0b"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/latchi/HubGameDrawer.java",
+      "sha256": "e43fff76c6bd61b7fdd5cb9f8285b6bb16357cebbcb1e6b8d4e6cb40447d8f58"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/latchi/HubLibrary.java",
+      "sha256": "c937a33d05fc120d537a76d4f14e534ab0dddd01b47db0a79e4604d1f341cc76"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/latchi/HubLocale.java",
+      "sha256": "60c8b9fb3376a7574d6e035d9ff89a659b1758e58d9e5c6ca8621e5828b0423a"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/latchi/HubRuntime.java",
+      "sha256": "8765754e4fa55f5b376b29e18f01a51b73d0bae0ea19ef08944f717183eff022"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/latchi/HubThermalGuard.java",
+      "sha256": "af8aa1b4a1a482d1549debf5ead9a1ef9fc0eea222a33ba50086312b28748607"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/latchi/HubUi.java",
+      "sha256": "7c25ebebe2580083c0ce6bd9cf2fd23359e72d3bf331b6a92096e04cf290c8bb"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/latchi/HubUpdatePolicy.java",
+      "sha256": "f5e7de811dc2839e72d84930c13873f31c22dc80778971155212e0be2dadb52b"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/latchi/HubUpdates.java",
+      "sha256": "7b6bbcca72e145ccf364667a42378f939c1578dc47abbf4562ea2393079c26c1"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/latchi/NativePaths.java",
+      "sha256": "69fcac87f19f18f24053b54bf505cb6cbd34c03329c004c1061480b6aa0f7fc5"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/latchi/PerformancePlan.java",
+      "sha256": "eba2466be1cef5c14d0ddb152be81815f8bec7df08de018bd149315914dbc75f"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/latchi/SessionHints.java",
+      "sha256": "a8af9bf6484ab7ce9e8780fb4eccdc206876e205e4e6d0f178231ebb87efa0cf"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/latchi/SettingsArchive.java",
+      "sha256": "affd8c5f6ca96e1fa16040a5ca068a91ee09c75d388b0a45bf003fa155147100"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/latchi/ThermalPolicy.java",
+      "sha256": "d132ea31e9e7fedf50d723f3a36bf2f467242b12ac1e78f8d567526a60325b80"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/renderer/effects/LatchiSharpenEffect.java",
+      "sha256": "2c65b53c52b3f118b019e76b4ffec74a2c1c1d7305842ec95fb955fd4b142f89"
+    },
+    {
+      "path": "app/src/main/res/drawable-nodpi/latchi_mark.png",
+      "sha256": "c62946fef6bf3a9701efdcc0e1910e390dfd2311bd5c02dfad71d1ce1dbeadde"
+    },
+    {
+      "path": "app/src/main/res/drawable/latchi_icon_foreground.xml",
+      "sha256": "dbb4388699837e58228510d2537d9325e89f4a048932e1907166bf21494ed7da"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi/ic_launcher.xml",
+      "sha256": "1622a6e80b35738e56eecb93fb9704737d544dc68cebbdfd6f0a62e488837a42"
+    },
+    {
+      "path": "app/src/main/res/values-ar/strings.xml",
+      "sha256": "70c2308d83ee61677c37d17ca7f20186955ab1ddb6922d2111ea2ceef36782a3"
+    },
+    {
+      "path": "app/src/main/res/values/latchi_hub.xml",
+      "sha256": "be63b0fab78d7d1966b9eeb11445b86d925c5141b2543cae32404169c6035645"
+    },
+    {
+      "path": "app/src/test/java/com/winlator/latchi/HubFeatureTests.java",
+      "sha256": "732300b6298b51b79b74b6668793cd2d26f3ccbad5488e7bc8647c89d3b9ddf8"
+    },
+    {
+      "path": "app/src/test/java/com/winlator/latchi/HubModernUiTest.java",
+      "sha256": "baa95f5095c561ef6d0acee9f20bc3f26ca22dd18929efae20284451a384acb9"
+    },
+    {
+      "path": "app/src/test/java/com/winlator/latchi/HubTests.java",
+      "sha256": "189ddcaa7e9c31b2f0d0b0e011175c3b34466616fb4475f9cd7286f5ade09fa0"
+    },
+    {
+      "path": "docs/RESEARCH-AND-SCOPE.md",
+      "sha256": "845b338cab2050d13428003ae714be882803efb06ce5ad49ca9bc25f3b981feb"
+    },
+    {
+      "path": "docs/UPGRADE-0.2.0.md",
+      "sha256": "2a511da1cca7fe151f153c7ecac06efa82b029122c4acc464e4b71125e0e52f2"
+    },
+    {
+      "path": "docs/VERIFICATION-0.2.0.json",
+      "sha256": "8d5f474a5017dd118f0ed8303b33cb2cb698550a0c8bf081fbdc24d2fd6699d7"
+    },
+    {
+      "path": "docs/VERIFICATION-alpha1.json",
+      "sha256": "433acab3eef8b581eea5dc6ad9281a09c71c0d3d0380b966af5e286d75979a47"
+    },
+    {
+      "path": "docs/دليل-الاستعمال.md",
+      "sha256": "1fb7768b79caf5a521f9346553d22dd4749763e36e9001662948881decf166f3"
+    },
+    {
+      "path": "scripts/check_core.py",
+      "sha256": "ba0322b0979f5778419c604e161b5f30da3b0b81df33b439821452cf0365cec9"
+    },
+    {
+      "path": "scripts/export_source.py",
+      "sha256": "32e337e9d9f2990ae3f2c168fd5c2080bface8906dc5af3b95ecfd3a80f1321b"
+    },
+    {
+      "path": "scripts/prepare_assets.py",
+      "sha256": "967241511ca3fb650b794a011d490a9f7869cb4e50aaffbfed7713ecb4deed69"
+    },
+    {
+      "path": "scripts/verify_release.py",
+      "sha256": "b818d52682e3456454ef2efa64a64fcd65c2be3113156860247c11ba547a69bf"
+    },
+    {
+      "path": "tests/CoreTests.java",
+      "sha256": "60f5842bb53d5d0a52c05e681f81527e04891d76b40396fa3c0b940807cd9814"
+    },
+    {
+      "path": "tests/evidence/android-framework-tests.json",
+      "sha256": "20f09406437e5ea340211e4b635414621648a389b6e68d66449db8daa7f06ae1"
+    },
+    {
+      "path": "tests/evidence/core-tests.txt",
+      "sha256": "d5f5404d33afb401a828df6f209bc669fd9e71acf3ad77bda9402a3935e3605c"
+    },
+    {
+      "path": "tests/evidence/engine-preservation-0.2.0.json",
+      "sha256": "45ee45da7823897a907320876fce973bbc0c4551626620095bd3c802155b4982"
+    }
+  ],
+  "modified_files": [
+    {
+      "path": ".gitignore",
+      "original_sha256": "18f1794684522474a73eef4a44c7ed6a98eafce2d8d62fdc23be660a4b57fc20",
+      "modified_sha256": "45106af62b49b2ff6e54be75788ea8b44a70de159e2082899906f9c402d51c71"
+    },
+    {
+      "path": "README.md",
+      "original_sha256": "533aab948ec1946dba91fcf4eb6f7039a87061fa2a490b0625b838284cf08d76",
+      "modified_sha256": "02939566edcabe0eca9fab19c920b701b415bb445600e8ffb9e16e10d8b6b0d1"
+    },
+    {
+      "path": "app/build.gradle",
+      "original_sha256": "4e21ca3aaaebc71da5519deb0f685e7340da1f183dd7b48d75d74aeda58ddcc6",
+      "modified_sha256": "dfc8910d9739143b1556268d8cae55168719f6f680101dfa97b074107837dafd"
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "original_sha256": "7aaac666d0057346b5d2a466306229123a33fc97f6a9e7755c4470ad13667fd6",
+      "modified_sha256": "40dd3e4ba2bf0b7e05b99fd58ff0df902b97fbbfadbdb3c9b1af6d52f188a00c"
+    },
+    {
+      "path": "app/src/main/cpp/CMakeLists.txt",
+      "original_sha256": "bac1ca7eccd00e8931afa0c584ac7dd19b22cfb7d8b8bfc051a281d450b04ceb",
+      "modified_sha256": "7de2093e081efaeeb54c89fd103d9d0a7b3eb24a23df6484d0f330cd68b61527"
+    },
+    {
+      "path": "app/src/main/cpp/gladiorenderer/include/gladio.h",
+      "original_sha256": "b884569d875772910ad326fdd4f13d488d8f4ab2b95a7957a96f473cb62dca51",
+      "modified_sha256": "6032e1a87347949cee230cfd662447ef0fed0385f95757b719a02ae60dba1d51"
+    },
+    {
+      "path": "app/src/main/cpp/gladiorenderer/src/compressed_texture.c",
+      "original_sha256": "7db7c47bb5e9239712f7e53961918b75aeccf041c963689e8845c43bbbafe17c",
+      "modified_sha256": "4db5b0304c37a70e62dda07409049017e02db0d54973371e0dacff1619cc3685"
+    },
+    {
+      "path": "app/src/main/cpp/vortekrenderer/include/vortek.h",
+      "original_sha256": "49fd4fb559dd46017cf9721d6ab5d96814f9c6f94ce57f0e8cdedcc6ad6cb421",
+      "modified_sha256": "10e78c8bebb388a2a852d3735914a1d03ad580e33961c3f7ebd593fead5b0512"
+    },
+    {
+      "path": "app/src/main/cpp/winlator/include/string_utils.h",
+      "original_sha256": "bf933878cb21e8388719ac8ed284e8606661e7c8b8ac88fab34f2fbceb15847a",
+      "modified_sha256": "a776dcfa95e7c501acb62b6ee748f80795aa9f29efdf19c134fd69266d18ad10"
+    },
+    {
+      "path": "app/src/main/cpp/winlator/include/time_utils.h",
+      "original_sha256": "e36e9c1653b55f90e01e2f91f84d52d36e986caff06ea0ac0cf490e6509bdf86",
+      "modified_sha256": "c6ab98a24913d5b3a6ce1891811e040b25a5709af19897069f9759f0375d1685"
+    },
+    {
+      "path": "app/src/main/cpp/winlator/include/winlator.h",
+      "original_sha256": "32226a62409982172d6ec02c3e2773902166b805d3b75d823fa0deb96540f567",
+      "modified_sha256": "5b969f14d1a27c014b9ec651a19008473409a08bd226cd3ce7a37929362f5f9b"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/ControlsEditorActivity.java",
+      "original_sha256": "8867ffa94dbe253e4e2f4a1721b7612627e3bb500d5705100df34ea70cbceb84",
+      "modified_sha256": "e718d205b05ed6613a1cd8254453dca654025190fa20c33abcb4ca095d3a734c"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/XServerDisplayActivity.java",
+      "original_sha256": "f5c14616971736d259ddc192fc7d2b4ba14b8e042be7d255d53a5bc436d47dec",
+      "modified_sha256": "eaeae1b55e51ef76c4a38bf952eeb8949094753981799611ac903f2618c90ae7"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/container/ContainerManager.java",
+      "original_sha256": "bbff78c7655711009773650cb51bab0c1eb017b2c350dbb425356130522d48a0",
+      "modified_sha256": "716ce9612163444a343a105d10fe30e0a05b6cb4db21f0f62a77543314604cb7"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/core/AppUtils.java",
+      "original_sha256": "92e0127973080a6022e484af1679ecc66e914a185900661832112c2e93c393cf",
+      "modified_sha256": "7aea199efa696f260478d19cf68d4ab8caf7ffdac5f74f1b0f9f13133698fd21"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/core/FileUtils.java",
+      "original_sha256": "cf9c0c12e71566fa1bf9d9c3dea97eb07e721223ed7e462caf514ab27f8ecd28",
+      "modified_sha256": "68d3d9e30da55e1d33c51387a60ca94ac815d7a99a6ffdc94ea75072e14fed31"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/core/LocaleHelper.java",
+      "original_sha256": "a929b6e6dfb113b02c5bc0a2f961967f6e8c6c5094768be564cc74128632a5b5",
+      "modified_sha256": "908d434010004baf6d097104808dd8e4c7e8f9308de9c2336a09e44714f7b46e"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/core/TarCompressorUtils.java",
+      "original_sha256": "88ab9e8127a05faa143b25f0924f26a138d28233f8d91bc1adf6fa41590af080",
+      "modified_sha256": "d607ba2d4041dc258ce5bc5e4b359faa0e022b9e7ed647acffa362b4a4477bec"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/inputcontrols/ControlElement.java",
+      "original_sha256": "567fae967b6bfc1d0ddb12e73b99b621e41ff0e53e05d47f8b478429d17d7fb1",
+      "modified_sha256": "6e0b31bbe9d446ab09bcfc81ee3bc09479dcd25c898b24778d13f97f9ed49943"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/renderer/EffectComposer.java",
+      "original_sha256": "4f3444d769c1603354c2328fe8a9d5ce88f7ecea0a92f0fda0134a1b88ac8d15",
+      "modified_sha256": "4127e9edd69d73973d30a442c78c90ba118887d6125bb66b3f75cbceaa0afb52"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/renderer/GLRenderer.java",
+      "original_sha256": "e1c59709a0bf9a57a42fabaa43b9afa981e662b1b5231538a5f6fba5a63a6dfc",
+      "modified_sha256": "3c9ae1a213b10330c7a554d99fcba3d4ee223d9d491a1df100c8423bb64874cf"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/renderer/RenderTarget.java",
+      "original_sha256": "1b6b272612ab90b97666ab0071c82706dedad386d1c851ee71bcc96aa0ae1412",
+      "modified_sha256": "5557b19967e3cf941b7ec4258b32ff1c6496e7c72e063852cbb5f288f9702f41"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/widget/FrameRating.java",
+      "original_sha256": "7ef769b1f86b92006bf714d46f2e170016ee766802f69e379d1296a0d0af025a",
+      "modified_sha256": "50bc6e47c54ad8723feda606f0226bc0b4aaa09e7814ffbd1e05150b86102408"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/widget/InputControlsView.java",
+      "original_sha256": "b0e92bcda24ecc3288419fe0d69b24b96df954a63e215c9e771527afcece2de9",
+      "modified_sha256": "cc5dae0978db8d5460d90cff986651d27b2535c62d6493203e5c3d9812a5efc3"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/widget/TouchpadView.java",
+      "original_sha256": "3775ad95dc0b5b92af6c0a6aca0cd2c0858c7ffaad3eb29cb0efd29693218669",
+      "modified_sha256": "e4bc171b9a19b09462fe4185dda4260acdf6895fa852b5a07bd56d033e28d10c"
+    },
+    {
+      "path": "app/src/main/java/com/winlator/xenvironment/RootFSInstaller.java",
+      "original_sha256": "b5ef155f7102b1e799ee1bfd0ac73fa07bf7267c7bdf75a90d0a15ea20c4aa48",
+      "modified_sha256": "91c3574c4d3a1d58aec3cfcc9c9b46e6730fedd97755b1ec30fd672574374a0d"
+    },
+    {
+      "path": "app/src/main/res/layout/main_menu_header.xml",
+      "original_sha256": "5287b9630dd7873bb55de2d2813912a9e53429ab0f43fe89debf3f3633cc8596",
+      "modified_sha256": "7677f09ea8e082338c5652121c560ed7a988b30eaef851e934320a3ff65edc65"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "original_sha256": "9c3a7e0a6515c6e1a7ae834a9ae430311ebc3241f7b2e5e7f0460aa690709a7c",
+      "modified_sha256": "335e713e63e05dd22d1c04a423304580441b0b7632eb465941a0e4f885a0e0b3"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+      "original_sha256": "9c3a7e0a6515c6e1a7ae834a9ae430311ebc3241f7b2e5e7f0460aa690709a7c",
+      "modified_sha256": "335e713e63e05dd22d1c04a423304580441b0b7632eb465941a0e4f885a0e0b3"
+    },
+    {
+      "path": "app/src/main/res/values-pt/strings.xml",
+      "original_sha256": "bdddd7ce3498e51ab48dd7739c4719bbd2b3959a60bd9baebc489866f03f7e8a",
+      "modified_sha256": "72f3ddc21a1f7cd4ddbb17f78fb52940242ba45753c3a8b7e97c65a800d4d4a5"
+    },
+    {
+      "path": "app/src/main/res/values-ru/strings.xml",
+      "original_sha256": "6c4609ccb083a3603ceea7a61cc4e69acd0dfd05e03ff61888d90dcd13a12784",
+      "modified_sha256": "992f6fad634fc39781c36b99b5a0c31203b914212dc1cb9964ac33a2516a073b"
+    },
+    {
+      "path": "app/src/main/res/values/ic_launcher_background.xml",
+      "original_sha256": "cd40bafe618ff506f4088778b135cb4faa15f25e0c9b475e22d730c74b7be115",
+      "modified_sha256": "02c517882cb796dc110c875ee4078147ef395cd7c6d0417367f0db0bdbc5f90a"
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "original_sha256": "2e3ebb8c82fb37df569c85436b922b1ddfb2ce978514d69c888c85f8c2e3dd7a",
+      "modified_sha256": "3b1f836207fea16d989f421df8f46cb63aa7753e75bb15c210a19862694f313b"
+    },
+    {
+      "path": "app/src/main/res/values/styles.xml",
+      "original_sha256": "e2b8a5d65d0a0cf3ccbac2235af86d6cee6d4c4d4b6997166177bf881f76917a",
+      "modified_sha256": "b6f6fa53f52265f641535fa5fd2194cc9d2521508256d83580979170ab77671b"
+    },
+    {
+      "path": "build.gradle",
+      "original_sha256": "3e75e63e80a50e29676dd74fc5a2159c150597baedab59369908e3afa87af659",
+      "modified_sha256": "f0827643cfe9ccd66885d4c2a8b98aebb5b980378c35273ea212fcc3fd06e449"
+    },
+    {
+      "path": "gradle.properties",
+      "original_sha256": "3f4b65ff099f0847dd8120cf6b2b9d7c2fa0f1c83437b3bf5a0659ae6b2cb787",
+      "modified_sha256": "f0eb2884c3fe34ade5aca2f13684d1bc94f6c337f717fd23af6a0b6f19053670"
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.properties",
+      "original_sha256": "c35ab8df1faed69639e2fbd91585d6bfeb4d1e57f9231de4e91db5574b0690f5",
+      "modified_sha256": "1aab9b15a9cc8b489c7267890d22d2bdca8e241ddec9807b0f20e11dfe68edc0"
+    }
+  ],
+  "since_delivered_alpha1": {
+    "added_files": [
+      {
+        "path": "app/src/main/assets/offline-bundle.json",
+        "sha256": "42226ba3cf78d05894284f21fcc895d6161a37f4a110e4fa38e5923f6b3f419a"
+      },
+      {
+        "path": "app/src/main/java/com/winlator/latchi/CoverArt.java",
+        "sha256": "bd0952ae4a98e952f785365a86d86bd2dddcf593ef2cf459f27938e9658f306f"
+      },
+      {
+        "path": "app/src/main/java/com/winlator/latchi/DisplayGeometry.java",
+        "sha256": "dd254882069c2e593694939ee29f85666614d31e78fd6df3476945b9040c02d9"
+      },
+      {
+        "path": "app/src/main/java/com/winlator/latchi/HubComponents.java",
+        "sha256": "25937478a1ba449dd03cbe553d67fa6fd776834f56e79b64756cb9f3565ddf0b"
+      },
+      {
+        "path": "app/src/main/java/com/winlator/latchi/HubGameDrawer.java",
+        "sha256": "e43fff76c6bd61b7fdd5cb9f8285b6bb16357cebbcb1e6b8d4e6cb40447d8f58"
+      },
+      {
+        "path": "app/src/main/java/com/winlator/latchi/HubLocale.java",
+        "sha256": "60c8b9fb3376a7574d6e035d9ff89a659b1758e58d9e5c6ca8621e5828b0423a"
+      },
+      {
+        "path": "app/src/main/java/com/winlator/latchi/HubThermalGuard.java",
+        "sha256": "af8aa1b4a1a482d1549debf5ead9a1ef9fc0eea222a33ba50086312b28748607"
+      },
+      {
+        "path": "app/src/main/java/com/winlator/latchi/HubUi.java",
+        "sha256": "7c25ebebe2580083c0ce6bd9cf2fd23359e72d3bf331b6a92096e04cf290c8bb"
+      },
+      {
+        "path": "app/src/main/java/com/winlator/latchi/HubUpdatePolicy.java",
+        "sha256": "f5e7de811dc2839e72d84930c13873f31c22dc80778971155212e0be2dadb52b"
+      },
+      {
+        "path": "app/src/main/java/com/winlator/latchi/HubUpdates.java",
+        "sha256": "7b6bbcca72e145ccf364667a42378f939c1578dc47abbf4562ea2393079c26c1"
+      },
+      {
+        "path": "app/src/main/java/com/winlator/latchi/ThermalPolicy.java",
+        "sha256": "d132ea31e9e7fedf50d723f3a36bf2f467242b12ac1e78f8d567526a60325b80"
+      },
+      {
+        "path": "app/src/main/res/drawable-nodpi/latchi_mark.png",
+        "sha256": "c62946fef6bf3a9701efdcc0e1910e390dfd2311bd5c02dfad71d1ce1dbeadde"
+      },
+      {
+        "path": "app/src/main/res/drawable/latchi_icon_foreground.xml",
+        "sha256": "dbb4388699837e58228510d2537d9325e89f4a048932e1907166bf21494ed7da"
+      },
+      {
+        "path": "app/src/main/res/values-ar/strings.xml",
+        "sha256": "70c2308d83ee61677c37d17ca7f20186955ab1ddb6922d2111ea2ceef36782a3"
+      },
+      {
+        "path": "app/src/test/java/com/winlator/latchi/HubFeatureTests.java",
+        "sha256": "732300b6298b51b79b74b6668793cd2d26f3ccbad5488e7bc8647c89d3b9ddf8"
+      },
+      {
+        "path": "docs/UPGRADE-0.2.0.md",
+        "sha256": "2a511da1cca7fe151f153c7ecac06efa82b029122c4acc464e4b71125e0e52f2"
+      },
+      {
+        "path": "docs/VERIFICATION-0.2.0.json",
+        "sha256": "8d5f474a5017dd118f0ed8303b33cb2cb698550a0c8bf081fbdc24d2fd6699d7"
+      },
+      {
+        "path": "scripts/check_core.py",
+        "sha256": "ba0322b0979f5778419c604e161b5f30da3b0b81df33b439821452cf0365cec9"
+      },
+      {
+        "path": "tests/evidence/engine-preservation-0.2.0.json",
+        "sha256": "45ee45da7823897a907320876fce973bbc0c4551626620095bd3c802155b4982"
+      }
+    ],
+    "modified_files": [
+      {
+        "path": "README.md",
+        "alpha1_sha256": "6555ad97633b78e208580f131dbe0e89d73a96018af398404bce3c7b80d8a9ba",
+        "sha256": "02939566edcabe0eca9fab19c920b701b415bb445600e8ffb9e16e10d8b6b0d1"
+      },
+      {
+        "path": "THIRD_PARTY_NOTICES.md",
+        "alpha1_sha256": "faa3ac6270b294122f5798f1a4f36460e6f3c4f7a51ebac8a09c178b9a3f4242",
+        "sha256": "8fd237c6d1a7924198b775edeeaf12bdd538c99ea9402e86e40e22e8d10fa81c"
+      },
+      {
+        "path": "app/build.gradle",
+        "alpha1_sha256": "59f86561179b5467f1831b22e891b8b9b577e4ef9797e4286754df680e9379e9",
+        "sha256": "dfc8910d9739143b1556268d8cae55168719f6f680101dfa97b074107837dafd"
+      },
+      {
+        "path": "app/src/main/AndroidManifest.xml",
+        "alpha1_sha256": "73c6e539f366fb2674a80d01b3ef47b988dbaabc2060c09bf9e6f0143d89083f",
+        "sha256": "40dd3e4ba2bf0b7e05b99fd58ff0df902b97fbbfadbdb3c9b1af6d52f188a00c"
+      },
+      {
+        "path": "app/src/main/assets/LATCHI-NOTICE.txt",
+        "alpha1_sha256": "192d192526869eb8bdbe4a466bf1478aa2058c256c880ca6be1d752b9c61f192",
+        "sha256": "827471ce56278ddd5388f5b8101768f1f0b36f6b921fdd6f867558e782b882d1"
+      },
+      {
+        "path": "app/src/main/assets/THIRD-PARTY-NOTICES.txt",
+        "alpha1_sha256": "faa3ac6270b294122f5798f1a4f36460e6f3c4f7a51ebac8a09c178b9a3f4242",
+        "sha256": "8fd237c6d1a7924198b775edeeaf12bdd538c99ea9402e86e40e22e8d10fa81c"
+      },
+      {
+        "path": "app/src/main/assets/splash-landscape.webp",
+        "alpha1_sha256": "7c5bbb041f83ad2f652c9ef767431f69e36ed8dea5b9e1934aa12cc969bb4dfe",
+        "sha256": "43acecc30334dd0d574a386fea5e3a19e7b67998160c8df39be0540a0148f340"
+      },
+      {
+        "path": "app/src/main/assets/splash-portrait.webp",
+        "alpha1_sha256": "7be79270796a20f9da209b7e6515cdd78457771e9877909cbf454e099eaffc15",
+        "sha256": "a62dac53ebd71cec4c7c862548297c024cd17f71205e6dbae43c8bd125b64b54"
+      },
+      {
+        "path": "app/src/main/cpp/CMakeLists.txt",
+        "alpha1_sha256": "11d11c344a9ab3174645d3cdcdbacf440563dc82e29534a3c27272e45f3b8ae7",
+        "sha256": "7de2093e081efaeeb54c89fd103d9d0a7b3eb24a23df6484d0f330cd68b61527"
+      },
+      {
+        "path": "app/src/main/java/com/winlator/XServerDisplayActivity.java",
+        "alpha1_sha256": "2a1b298cb6687341ff205f1cd2c471107b4989e6095d60c3df74fc8ca43aeaac",
+        "sha256": "eaeae1b55e51ef76c4a38bf952eeb8949094753981799611ac903f2618c90ae7"
+      },
+      {
+        "path": "app/src/main/java/com/winlator/core/LocaleHelper.java",
+        "alpha1_sha256": "a929b6e6dfb113b02c5bc0a2f961967f6e8c6c5094768be564cc74128632a5b5",
+        "sha256": "908d434010004baf6d097104808dd8e4c7e8f9308de9c2336a09e44714f7b46e"
+      },
+      {
+        "path": "app/src/main/java/com/winlator/latchi/GameHubActivity.java",
+        "alpha1_sha256": "dd9baf8e1fbd7cc5e63eae1daebaad87576e9fb5e2264b6b01842e8c22495f85",
+        "sha256": "80c905f92ad6a1f58f23b052193adc6364ceec0b21fc5c95434308a60af7cd68"
+      },
+      {
+        "path": "app/src/main/java/com/winlator/latchi/HubBackup.java",
+        "alpha1_sha256": "3b3978fc1bba05e78b1df9ebe0fa8fe0b9d50af374584ad026ae250e969ba22b",
+        "sha256": "8a684efb3081aa32e902ab54ff8147b6a8eb61f6095e7d775c885be7b2fe2293"
+      },
+      {
+        "path": "app/src/main/java/com/winlator/latchi/HubLibrary.java",
+        "alpha1_sha256": "2f7b2056174c2f5484103766d2bf9d855de46ce4540118663f30189bd161625b",
+        "sha256": "c937a33d05fc120d537a76d4f14e534ab0dddd01b47db0a79e4604d1f341cc76"
+      },
+      {
+        "path": "app/src/main/java/com/winlator/latchi/HubRuntime.java",
+        "alpha1_sha256": "ca3ec0e126296fb2053f74c3d7686230329eaff34bcd3c3f2ddc7b792bd012c3",
+        "sha256": "8765754e4fa55f5b376b29e18f01a51b73d0bae0ea19ef08944f717183eff022"
+      },
+      {
+        "path": "app/src/main/java/com/winlator/latchi/PerformancePlan.java",
+        "alpha1_sha256": "47f0e4f83a3a2b88690b3c6a58690eb787aabc84c2a0df568e35e141de0d16d2",
+        "sha256": "eba2466be1cef5c14d0ddb152be81815f8bec7df08de018bd149315914dbc75f"
+      },
+      {
+        "path": "app/src/main/java/com/winlator/latchi/SessionHints.java",
+        "alpha1_sha256": "019667f34460dd0ac8fbf01b827256f3b36addbfdc27ac38119134d46538550c",
+        "sha256": "a8af9bf6484ab7ce9e8780fb4eccdc206876e205e4e6d0f178231ebb87efa0cf"
+      },
+      {
+        "path": "app/src/main/java/com/winlator/renderer/GLRenderer.java",
+        "alpha1_sha256": "e1c59709a0bf9a57a42fabaa43b9afa981e662b1b5231538a5f6fba5a63a6dfc",
+        "sha256": "3c9ae1a213b10330c7a554d99fcba3d4ee223d9d491a1df100c8423bb64874cf"
+      },
+      {
+        "path": "app/src/main/java/com/winlator/widget/FrameRating.java",
+        "alpha1_sha256": "7ef769b1f86b92006bf714d46f2e170016ee766802f69e379d1296a0d0af025a",
+        "sha256": "50bc6e47c54ad8723feda606f0226bc0b4aaa09e7814ffbd1e05150b86102408"
+      },
+      {
+        "path": "app/src/main/java/com/winlator/widget/TouchpadView.java",
+        "alpha1_sha256": "3775ad95dc0b5b92af6c0a6aca0cd2c0858c7ffaad3eb29cb0efd29693218669",
+        "sha256": "e4bc171b9a19b09462fe4185dda4260acdf6895fa852b5a07bd56d033e28d10c"
+      },
+      {
+        "path": "app/src/main/res/layout/main_menu_header.xml",
+        "alpha1_sha256": "5287b9630dd7873bb55de2d2813912a9e53429ab0f43fe89debf3f3633cc8596",
+        "sha256": "7677f09ea8e082338c5652121c560ed7a988b30eaef851e934320a3ff65edc65"
+      },
+      {
+        "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+        "alpha1_sha256": "4eb5e7d0bed292c100e42ca25e6713f7d048fe27a7c40fd26fdf6b01dfd7ba32",
+        "sha256": "335e713e63e05dd22d1c04a423304580441b0b7632eb465941a0e4f885a0e0b3"
+      },
+      {
+        "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+        "alpha1_sha256": "4eb5e7d0bed292c100e42ca25e6713f7d048fe27a7c40fd26fdf6b01dfd7ba32",
+        "sha256": "335e713e63e05dd22d1c04a423304580441b0b7632eb465941a0e4f885a0e0b3"
+      },
+      {
+        "path": "app/src/main/res/mipmap-anydpi/ic_launcher.xml",
+        "alpha1_sha256": "4eb5e7d0bed292c100e42ca25e6713f7d048fe27a7c40fd26fdf6b01dfd7ba32",
+        "sha256": "1622a6e80b35738e56eecb93fb9704737d544dc68cebbdfd6f0a62e488837a42"
+      },
+      {
+        "path": "app/src/main/res/values-pt/strings.xml",
+        "alpha1_sha256": "d24f88698dc991d01ace7fff9ccc8b4ee1402c0b11bfbef3064017b6b23b8afc",
+        "sha256": "72f3ddc21a1f7cd4ddbb17f78fb52940242ba45753c3a8b7e97c65a800d4d4a5"
+      },
+      {
+        "path": "app/src/main/res/values-ru/strings.xml",
+        "alpha1_sha256": "24be5798580d24638e4c297b85f7e339a506c054d3b3a763a3df39e701067ff5",
+        "sha256": "992f6fad634fc39781c36b99b5a0c31203b914212dc1cb9964ac33a2516a073b"
+      },
+      {
+        "path": "app/src/main/res/values/ic_launcher_background.xml",
+        "alpha1_sha256": "cd40bafe618ff506f4088778b135cb4faa15f25e0c9b475e22d730c74b7be115",
+        "sha256": "02c517882cb796dc110c875ee4078147ef395cd7c6d0417367f0db0bdbc5f90a"
+      },
+      {
+        "path": "app/src/main/res/values/latchi_hub.xml",
+        "alpha1_sha256": "370207ac2ec021c2eefc008d7bcb5c0f25579d6d866362027f1f0f9bfd52b896",
+        "sha256": "be63b0fab78d7d1966b9eeb11445b86d925c5141b2543cae32404169c6035645"
+      },
+      {
+        "path": "app/src/main/res/values/strings.xml",
+        "alpha1_sha256": "b1d962f3e6e91b47a7cc406f73b57af765b62559a716a2e1c000b38ec05d9d93",
+        "sha256": "3b1f836207fea16d989f421df8f46cb63aa7753e75bb15c210a19862694f313b"
+      },
+      {
+        "path": "app/src/main/res/values/styles.xml",
+        "alpha1_sha256": "e2b8a5d65d0a0cf3ccbac2235af86d6cee6d4c4d4b6997166177bf881f76917a",
+        "sha256": "b6f6fa53f52265f641535fa5fd2194cc9d2521508256d83580979170ab77671b"
+      },
+      {
+        "path": "app/src/test/java/com/winlator/latchi/HubModernUiTest.java",
+        "alpha1_sha256": "db5a5217cb62ccc28d755d38146a21284d3ede8b727b2c0cce9a7edbba6abc33",
+        "sha256": "baa95f5095c561ef6d0acee9f20bc3f26ca22dd18929efae20284451a384acb9"
+      },
+      {
+        "path": "app/src/test/java/com/winlator/latchi/HubTests.java",
+        "alpha1_sha256": "1055f8a6eaae522f9c91a589c9f21fd7a779d3039c96bc752677d9463da600b4",
+        "sha256": "189ddcaa7e9c31b2f0d0b0e011175c3b34466616fb4475f9cd7286f5ade09fa0"
+      },
+      {
+        "path": "docs/RESEARCH-AND-SCOPE.md",
+        "alpha1_sha256": "1fed33a19a447a5739d42d749790e20695706f684106f43a008353fbe73a04ec",
+        "sha256": "845b338cab2050d13428003ae714be882803efb06ce5ad49ca9bc25f3b981feb"
+      },
+      {
+        "path": "docs/دليل-الاستعمال.md",
+        "alpha1_sha256": "73ad3e3ec3a9fa11e15bda7c8fd52bfd777398689bd90e1072dd629aeac9f88c",
+        "sha256": "1fb7768b79caf5a521f9346553d22dd4749763e36e9001662948881decf166f3"
+      },
+      {
+        "path": "scripts/prepare_assets.py",
+        "alpha1_sha256": "1d63bd4b8bf85d852e539f53affd50c9a61a5d7a2f70184d67df673415771dac",
+        "sha256": "967241511ca3fb650b794a011d490a9f7869cb4e50aaffbfed7713ecb4deed69"
+      },
+      {
+        "path": "scripts/verify_release.py",
+        "alpha1_sha256": "e1a266c88ca03777583b21b85accce15ffbc6f6bf9b3ce7a40e4aac99cfd80c6",
+        "sha256": "b818d52682e3456454ef2efa64a64fcd65c2be3113156860247c11ba547a69bf"
+      },
+      {
+        "path": "tests/CoreTests.java",
+        "alpha1_sha256": "b2f0b440c0e172e923ac8f0e296dbc40717163becabdbbbd8eb586d914f06923",
+        "sha256": "60f5842bb53d5d0a52c05e681f81527e04891d76b40396fa3c0b940807cd9814"
+      },
+      {
+        "path": "tests/evidence/android-framework-tests.json",
+        "alpha1_sha256": "f667ac65a6e969385dabb009c510fc398074e3e223a562f86b34db8c526f83ab",
+        "sha256": "20f09406437e5ea340211e4b635414621648a389b6e68d66449db8daa7f06ae1"
+      },
+      {
+        "path": "tests/evidence/core-tests.txt",
+        "alpha1_sha256": "c74b5ab4e7c2df852c252d04a41e083e397f00e7244d795df50193f2b761a6ee",
+        "sha256": "d5f5404d33afb401a828df6f209bc669fd9e71acf3ad77bda9402a3935e3605c"
+      }
+    ],
+    "removed_exported_files": []
+  },
+  "native_engine_preservation": {
+    "engine_source_baseline": "0.1.0-alpha1",
+    "derived_archives_unchanged": 7,
+    "rootfs_relocation_manifest_unchanged": true,
+    "native_source_or_prebuilt_changes": [
+      "app/src/main/cpp/CMakeLists.txt"
+    ],
+    "native_build_script_change": "single-slot Ninja job pool only; not engine algorithm or native driver changes",
+    "pinned_rootfs_bytes": 65254618,
+    "pinned_rootfs_sha256": "aeea2938cc63b0708cb2da999b5a0e3915229b6ab4eac13de061c87f34ffc1dc",
+    "owner_fps_report_for_alpha1_only": "approximately 30–40 FPS; not independently measured and not a benchmark of this update",
+    "current_apk_sha256": "82392ed295aa5e2efdc03890f7bd2de2661b46f00958b899c127ec6149135b87",
+    "alpha1_apk_sha256": "fe8dd92514cf892129b4ecef465b410d95c48da87de17e62709568777410716d",
+    "current_native_library_count": 35,
+    "native_libraries_byte_identical_to_alpha1": [
+      "libFLAC.so",
+      "libc++_shared.so",
+      "libfile_redirect_hook.so",
+      "libfluidsynth-assetloader.so",
+      "libfluidsynth.so",
+      "libgio-2.0.so",
+      "libgladiorenderer.so",
+      "libglib-2.0.so",
+      "libgmodule-2.0.so",
+      "libgobject-2.0.so",
+      "libgsl_alloc_hook.so",
+      "libgthread-2.0.so",
+      "libhook_impl.so",
+      "libinstpatch-1.0.so",
+      "libltdl.so",
+      "libmain_hook.so",
+      "libmidihandler.so",
+      "liboboe.so",
+      "libogg.so",
+      "libomp.so",
+      "libopus.so",
+      "libpcre.so",
+      "libpcreposix.so",
+      "libpulse.so",
+      "libpulseaudio.so",
+      "libpulsecommon-13.0.so",
+      "libpulsecore-13.0.so",
+      "libsndfile.so",
+      "libvirglrenderer.so",
+      "libvorbis.so",
+      "libvorbisenc.so",
+      "libvorbisfile.so",
+      "libvortekrenderer.so",
+      "libwinlator.so",
+      "libzstd-jni-1.5.7-12.so"
+    ],
+    "rebuilt_native_libraries_with_different_bytes": [],
+    "native_binary_comparison_is_execution_validation": false
+  },
+  "implementation_decisions": "docs/UPGRADE-0.2.0.md",
+  "build_and_static_receipt": "docs/VERIFICATION-0.2.0.json",
+  "original_reference_photographs_or_credentials_exported": false
+}

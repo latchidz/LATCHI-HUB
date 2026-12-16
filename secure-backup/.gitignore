@@ -1,0 +1,6 @@
+*
+!.gitignore
+!README-AR.md
+!restore.py
+!requirements.txt
+!credentials-v1.latchivault
